@@ -19,8 +19,8 @@ if you want to contribute or help me .. feel free, all help is welcomed
 
 
 ***Student Data Storage Format***
-space
-reg_num
-name
-class
-DOB
+1.space
+2.reg_num
+3.name
+4.class
+5.DOB
