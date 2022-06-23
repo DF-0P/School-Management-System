@@ -16,3 +16,11 @@ I hope to add more functions like:
 2. Ability to run a check for the student data to determine if the student is a student of the school before being let inside
 
 if you want to contribute or help me .. feel free, all help is welcomed
+
+
+***Student Data Storage Format***
+space
+reg_num
+name
+class
+DOB
